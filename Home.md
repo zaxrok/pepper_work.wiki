@@ -21,4 +21,4 @@ roslaunch pepper_gazebo_plugin pepper_gazebo_plugin_Y20.launch
 - pepper_moveit_config
 - pepper_robot
 - pepper_sensors_py
-- roboticsgroup_gazebo_plugins
+- roboticsgroup_gazebo_plugins : for bug fixing of gazebo
