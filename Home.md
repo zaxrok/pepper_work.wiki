@@ -22,3 +22,6 @@ roslaunch pepper_gazebo_plugin pepper_gazebo_plugin_Y20.launch
 - pepper_robot
 - pepper_sensors_py
 - roboticsgroup_gazebo_plugins : for bug fixing of gazebo
+
+
+http://ros-naoqi.github.io/naoqi_driver/start.html
